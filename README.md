@@ -45,5 +45,3 @@ My original contributions are licensed under the [ISC License](LICENSE), consist
 This grant applies only to original contributions I have the right to license. Course-derived material, external libraries, fonts, media, and other third-party content retain their respective ownership and terms.
 
 The real-estate project's package metadata retains the author credit to Juan De La Torre and the course description “Curso Desarrollo Web Completo.”
-
-See [Third-party notices](THIRD_PARTY_NOTICES.md) for the attributions identified in this collection.
